@@ -1,7 +1,7 @@
 /** Read a PDF in the browser with pdf.js: text lines (grouped by y) + link annotations. The file never leaves the device. */
 export async function readPdf(file: File): Promise<{ text: string; links: string[] }> {
   const pdfjs = await import("pdfjs-dist");
-  pdfjs.GlobalWorkerOptions.workerSrc = "/pdf.worker.min.mjs";
+  pdfjs.GlobalWorkerOptions.workerSrc = `${process.env.NEXT_PUBLIC_BASE_PATH ?? ""}/pdf.worker.min.mjs`;
   const doc = await pdfjs.getDocument({ data: new Uint8Array(await file.arrayBuffer()) }).promise;
   const out: string[] = [];
   const links: string[] = [];

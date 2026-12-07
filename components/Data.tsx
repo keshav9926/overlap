@@ -1,7 +1,7 @@
 "use client";
 import { useMemo, useState } from "react";
 import { EMAILS, STARTUPS, founderEmail } from "@/lib/data";
-import { mask } from "@/lib/email";
+import { candidates, mask, mxProvider } from "@/lib/email";
 import { tagLabel } from "@/lib/compose";
 import type { Confidence } from "@/lib/types";
 import { Btn, Chip, ConfidenceBadge, Section, host } from "./ui";
@@ -15,7 +15,22 @@ type Lab = {
   confidence: Confidence;
   candidates: { email: string; pattern: string }[];
   error?: string;
+  browserOnly?: boolean;
 };
+
+// Static hosting has no server route: fall back to what a browser can do (DNS-over-HTTPS + known patterns).
+async function browserLab(name: string, domain: string): Promise<Lab> {
+  const d = domain.trim().toLowerCase().replace(/^https?:\/\//, "").replace(/^www\./, "").replace(/\/.*$/, "");
+  const j = await fetch(`https://dns.google/resolve?name=${encodeURIComponent(d)}&type=MX`).then((r) => r.json()).catch(() => ({}));
+  const hosts: string[] = ((j.Answer ?? []) as { type: number; data: string }[])
+    .filter((a) => a.type === 15)
+    .map((a) => a.data.split(" "))
+    .sort((a, b) => Number(a[0]) - Number(b[0]))
+    .map((a) => a[1].replace(/\.$/, ""));
+  const known = Object.values(EMAILS).find((e) => e?.domain === d);
+  const pattern = known?.pattern ?? null;
+  return { domain: d, mx: { ok: hosts.length > 0, provider: mxProvider(hosts), hosts: hosts.slice(0, 3) }, pages: [], votes: {}, pattern, confidence: !hosts.length ? "low" : known?.confidence === "high" ? "high" : "medium", candidates: candidates(name, d, pattern).slice(0, 5), browserOnly: true };
+}
 
 const COSTS: [string, string, string, string][] = [
   ["This pipeline (DIY)", "MX + own-site pages + public GitHub commits + Gravatar", "$0", "Free APIs; GitHub 5,000 req/hr with a token"],
@@ -205,8 +220,9 @@ function EmailLab() {
     setBusy(true);
     setRes(null);
     try {
-      const r = await fetch("/api/email-lab", { method: "POST", headers: { "content-type": "application/json" }, body: JSON.stringify({ name, domain }) });
-      setRes(await r.json());
+      const r = await fetch(`${process.env.NEXT_PUBLIC_BASE_PATH ?? ""}/api/email-lab`, { method: "POST", headers: { "content-type": "application/json" }, body: JSON.stringify({ name, domain }) }).catch(() => null);
+      const ct = r?.headers.get("content-type") ?? "";
+      setRes(r && (r.ok || r.status === 400) && ct.includes("json") ? await r.json() : await browserLab(name, domain));
     } catch {
       setRes({ error: "Network error" } as Lab);
     } finally {
@@ -264,6 +280,7 @@ function EmailLab() {
               </li>
             ))}
           </ol>
+          {res.browserOnly && <p className="text-[11px] text-warn">Static demo: MX checked live from your browser; pattern taken from the database when the domain is in it. The own-site crawl runs in the server build (npm run dev).</p>}
           <p className="text-[11px] text-faint">Candidates are masked. Real use: verify #1 with a verifier API before sending, never blast all five.</p>
         </div>
       )}
