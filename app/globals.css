@@ -1,26 +1,38 @@
 @import "tailwindcss";
 
-:root {
-  --background: #ffffff;
-  --foreground: #171717;
+@theme {
+  --color-paper: #f6f4ee;
+  --color-card: #ffffff;
+  --color-ink: #17150f;
+  --color-muted: #6e6a60;
+  --color-faint: #a29d91;
+  --color-line: #e6e1d6;
+  --color-you: #e4572e;
+  --color-them: #2851e0;
+  --color-both: #6c3fc9;
+  --color-ok: #1f8a5b;
+  --color-warn: #b7791f;
+  --color-bad: #c2341b;
+  --font-sans: var(--font-inter), ui-sans-serif, system-ui, sans-serif;
+  --font-display: var(--font-instrument), Georgia, serif;
+  --font-mono: var(--font-jet), ui-monospace, monospace;
 }
 
-@theme inline {
-  --color-background: var(--background);
-  --color-foreground: var(--foreground);
-  --font-sans: var(--font-geist-sans);
-  --font-mono: var(--font-geist-mono);
-}
+html { background: var(--color-paper); color: var(--color-ink); }
+body { font-family: var(--font-sans); -webkit-font-smoothing: antialiased; }
+::selection { background: color-mix(in srgb, var(--color-both) 22%, transparent); }
 
-@media (prefers-color-scheme: dark) {
-  :root {
-    --background: #0a0a0a;
-    --foreground: #ededed;
-  }
-}
+@keyframes rise { from { opacity: 0; transform: translateY(6px); } to { opacity: 1; transform: none; } }
+.rise { animation: rise 0.45s cubic-bezier(0.2, 0.7, 0.2, 1) both; }
 
-body {
-  background: var(--background);
-  color: var(--foreground);
-  font-family: Arial, Helvetica, sans-serif;
-}
+@keyframes draw { from { stroke-dashoffset: var(--len); } to { stroke-dashoffset: 0; } }
+@keyframes bloom { from { transform: scale(0.6); opacity: 0; } to { transform: none; opacity: 1; } }
+.bloom { transform-box: fill-box; transform-origin: center; animation: bloom 0.7s cubic-bezier(0.2, 0.7, 0.2, 1) both; }
+
+.mark-you { background: color-mix(in srgb, var(--color-you) 14%, transparent); box-shadow: inset 0 -2px 0 var(--color-you); }
+.mark-them { background: color-mix(in srgb, var(--color-them) 12%, transparent); box-shadow: inset 0 -2px 0 var(--color-them); }
+.mark-both { background: color-mix(in srgb, var(--color-both) 14%, transparent); box-shadow: inset 0 -2px 0 var(--color-both); }
+.mark-bad { background: color-mix(in srgb, var(--color-bad) 14%, transparent); box-shadow: inset 0 -2px 0 var(--color-bad); text-decoration: wavy underline var(--color-bad); }
+
+.scroll-thin { scrollbar-width: thin; scrollbar-color: var(--color-line) transparent; }
+@media (prefers-reduced-motion: reduce) { .rise, .bloom { animation: none; } }

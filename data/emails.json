@@ -1,0 +1,1863 @@
+{
+ "sarvam-ai": {
+  "domain": "sarvam.ai",
+  "mx": {
+   "ok": true,
+   "provider": "Google Workspace",
+   "hosts": [
+    "smtp.google.com"
+   ]
+  },
+  "pattern": "{first}",
+  "evidence": [
+   {
+    "kind": "mx",
+    "detail": "MX → Google Workspace (smtp.google.com)"
+   },
+   {
+    "kind": "github",
+    "detail": "Commit by a team member uses {first}{last}",
+    "url": "https://github.com/sarvamai/skills"
+   },
+   {
+    "kind": "github",
+    "detail": "Commit by a team member uses {first}",
+    "url": "https://github.com/sarvamai/skills"
+   },
+   {
+    "kind": "github",
+    "detail": "Commit by a team member uses {first}",
+    "url": "https://github.com/sarvamai/skills"
+   }
+  ],
+  "confidence": "high",
+  "founders": {
+   "sarvam-ai--pratyush-kumar": {
+    "email": "p•••••@sarvam.ai",
+    "confidence": "high",
+    "how": "{first} · seen at sarvam.ai",
+    "gravatar": false
+   },
+   "sarvam-ai--vivek-raghavan": {
+    "email": "v••••@sarvam.ai",
+    "confidence": "high",
+    "how": "{first} · seen at sarvam.ai",
+    "gravatar": false
+   }
+  }
+ },
+ "composio": {
+  "domain": "composio.dev",
+  "mx": {
+   "ok": true,
+   "provider": "Google Workspace",
+   "hosts": [
+    "aspmx.l.google.com",
+    "alt1.aspmx.l.google.com",
+    "alt2.aspmx.l.google.com"
+   ]
+  },
+  "pattern": "{first}",
+  "evidence": [
+   {
+    "kind": "mx",
+    "detail": "MX → Google Workspace (aspmx.l.google.com)"
+   },
+   {
+    "kind": "github",
+    "detail": "Commit by a team member uses {first}",
+    "url": "https://github.com/ComposioHQ/composio"
+   },
+   {
+    "kind": "github",
+    "detail": "Commit by a team member uses {first}",
+    "url": "https://github.com/ComposioHQ/helm-charts"
+   },
+   {
+    "kind": "github",
+    "detail": "Commit by a team member uses {first}.{last}",
+    "url": "https://github.com/ComposioHQ/helm-charts"
+   },
+   {
+    "kind": "github",
+    "detail": "Commit by a team member uses {first}",
+    "url": "https://github.com/ComposioHQ/helm-charts"
+   },
+   {
+    "kind": "github",
+    "detail": "Commit by a team member uses {first}",
+    "url": "https://github.com/ComposioHQ/helm-charts"
+   },
+   {
+    "kind": "github",
+    "detail": "Commit by a team member uses {first}",
+    "url": "https://github.com/ComposioHQ/memebot"
+   }
+  ],
+  "confidence": "high",
+  "founders": {
+   "composio--soham-ganatra": {
+    "email": "s••••@composio.dev",
+    "confidence": "high",
+    "how": "{first} · seen at composio.dev",
+    "gravatar": false
+   },
+   "composio--karan-vaidya": {
+    "email": "k••••@composio.dev",
+    "confidence": "high",
+    "how": "{first} · seen at composio.dev",
+    "gravatar": false
+   }
+  }
+ },
+ "truefoundry": {
+  "domain": "truefoundry.com",
+  "mx": {
+   "ok": true,
+   "provider": "Google Workspace",
+   "hosts": [
+    "aspmx.l.google.com",
+    "alt1.aspmx.l.google.com",
+    "alt2.aspmx.l.google.com"
+   ]
+  },
+  "pattern": "{first}",
+  "evidence": [
+   {
+    "kind": "mx",
+    "detail": "MX → Google Workspace (aspmx.l.google.com)"
+   },
+   {
+    "kind": "github",
+    "detail": "Commit by a team member uses {first}",
+    "url": "https://github.com/truefoundry/tfy-local-ai-setup"
+   },
+   {
+    "kind": "github",
+    "detail": "Commit by a team member uses {first}",
+    "url": "https://github.com/truefoundry/integrations-custom-guardrails"
+   }
+  ],
+  "confidence": "high",
+  "founders": {
+   "truefoundry--nikunj-bajaj": {
+    "email": "n•••••@truefoundry.com",
+    "confidence": "high",
+    "how": "{first} · seen at truefoundry.com",
+    "gravatar": false
+   },
+   "truefoundry--abhishek-choudhary": {
+    "email": "a•••••@truefoundry.com",
+    "confidence": "high",
+    "how": "{first} · seen at truefoundry.com",
+    "gravatar": false
+   },
+   "truefoundry--anuraag-gutgutia": {
+    "email": "a•••••@truefoundry.com",
+    "confidence": "high",
+    "how": "{first} · seen at truefoundry.com",
+    "gravatar": false
+   }
+  }
+ },
+ "portkey": {
+  "domain": "portkey.ai",
+  "mx": {
+   "ok": true,
+   "provider": "Security gateway",
+   "hosts": [
+    "mxa-00169c01.gslb.pphosted.com",
+    "mxb-00169c01.gslb.pphosted.com"
+   ]
+  },
+  "pattern": "{first}.{last}",
+  "evidence": [
+   {
+    "kind": "mx",
+    "detail": "MX → Security gateway (mxa-00169c01.gslb.pphosted.com)"
+   },
+   {
+    "kind": "github",
+    "detail": "Commit by a founder uses {first}",
+    "url": "https://github.com/Portkey-AI/docs-core"
+   },
+   {
+    "kind": "github",
+    "detail": "Commit by a team member uses {first}.{last}",
+    "url": "https://github.com/Portkey-AI/docs-core"
+   },
+   {
+    "kind": "github",
+    "detail": "Commit by a team member uses {first}.{last}",
+    "url": "https://github.com/Portkey-AI/docs-core"
+   },
+   {
+    "kind": "github",
+    "detail": "Commit by a team member uses {first}.{last}",
+    "url": "https://github.com/Portkey-AI/docs-core"
+   },
+   {
+    "kind": "github",
+    "detail": "Commit by a team member uses {first}.{last}",
+    "url": "https://github.com/Portkey-AI/models"
+   },
+   {
+    "kind": "github",
+    "detail": "Commit by a team member uses {first}.{last}",
+    "url": "https://github.com/Portkey-AI/models"
+   },
+   {
+    "kind": "github",
+    "detail": "Commit by a team member uses {first}",
+    "url": "https://github.com/Portkey-AI/models"
+   }
+  ],
+  "confidence": "high",
+  "founders": {
+   "portkey--rohit-agarwal": {
+    "email": "r••••@portkey.ai",
+    "confidence": "public",
+    "how": "Exact address seen in a public source"
+   },
+   "portkey--ayush-garg": {
+    "email": "a•••••@portkey.ai",
+    "confidence": "high",
+    "how": "{first}.{last} · seen at portkey.ai",
+    "gravatar": false
+   }
+  }
+ },
+ "simplismart": {
+  "domain": "simplismart.ai",
+  "mx": {
+   "ok": true,
+   "provider": "Google Workspace",
+   "hosts": [
+    "aspmx.l.google.com",
+    "alt1.aspmx.l.google.com",
+    "alt2.aspmx.l.google.com"
+   ]
+  },
+  "pattern": "{first}",
+  "evidence": [
+   {
+    "kind": "mx",
+    "detail": "MX → Google Workspace (aspmx.l.google.com)"
+   },
+   {
+    "kind": "prior",
+    "detail": "No public evidence; using the common founder pattern {first}"
+   }
+  ],
+  "confidence": "medium",
+  "founders": {
+   "simplismart--amritanshu-jain": {
+    "email": "a•••••@simplismart.ai",
+    "confidence": "medium",
+    "how": "{first} · common founder pattern",
+    "gravatar": false
+   },
+   "simplismart--devansh-ghatak": {
+    "email": "d•••••@simplismart.ai",
+    "confidence": "medium",
+    "how": "{first} · common founder pattern",
+    "gravatar": false
+   }
+  }
+ },
+ "smallest-ai": {
+  "domain": "smallest.ai",
+  "mx": {
+   "ok": true,
+   "provider": "Google Workspace",
+   "hosts": [
+    "smtp.google.com"
+   ]
+  },
+  "pattern": "{first}",
+  "evidence": [
+   {
+    "kind": "mx",
+    "detail": "MX → Google Workspace (smtp.google.com)"
+   },
+   {
+    "kind": "github",
+    "detail": "Commit by a team member uses {first}",
+    "url": "https://github.com/smallest-inc/smallest-python-sdk"
+   },
+   {
+    "kind": "github",
+    "detail": "Commit by a team member uses {first}",
+    "url": "https://github.com/smallest-inc/smallest-self-host"
+   }
+  ],
+  "confidence": "high",
+  "founders": {
+   "smallest-ai--sudarshan-kamath": {
+    "email": "s•••••@smallest.ai",
+    "confidence": "high",
+    "how": "{first} · Gravatar exists for this address",
+    "gravatar": true
+   },
+   "smallest-ai--akshat-mandloi": {
+    "email": "a•••••@smallest.ai",
+    "confidence": "high",
+    "how": "{first} · seen at smallest.ai",
+    "gravatar": false
+   }
+  }
+ },
+ "gnani-ai": {
+  "domain": "gnani.ai",
+  "mx": {
+   "ok": true,
+   "provider": "Microsoft 365",
+   "hosts": [
+    "gnani-ai.mail.protection.outlook.com"
+   ]
+  },
+  "pattern": "{first}",
+  "evidence": [
+   {
+    "kind": "mx",
+    "detail": "MX → Microsoft 365 (gnani-ai.mail.protection.outlook.com)"
+   },
+   {
+    "kind": "github",
+    "detail": "Commit by a team member uses {first}",
+    "url": "https://github.com/Gnani-AI/API-service"
+   },
+   {
+    "kind": "github",
+    "detail": "Commit by a team member uses {first}",
+    "url": "https://github.com/Gnani-AI/API-service"
+   },
+   {
+    "kind": "github",
+    "detail": "Commit by a team member uses {first}",
+    "url": "https://github.com/Gnani-AI/API-service"
+   },
+   {
+    "kind": "github",
+    "detail": "Commit by a team member uses {first}",
+    "url": "https://github.com/Gnani-AI/API-service"
+   }
+  ],
+  "confidence": "high",
+  "founders": {
+   "gnani-ai--ganesh-gopalan": {
+    "email": "g•••••@gnani.ai",
+    "confidence": "high",
+    "how": "{first} · seen at gnani.ai",
+    "gravatar": false
+   },
+   "gnani-ai--ananth-nagaraj": {
+    "email": "a•••••@gnani.ai",
+    "confidence": "high",
+    "how": "{first} · seen at gnani.ai",
+    "gravatar": false
+   },
+   "gnani-ai--bharath-shankar": {
+    "email": "b•••••@gnani.ai",
+    "confidence": "high",
+    "how": "{first} · seen at gnani.ai",
+    "gravatar": false
+   }
+  }
+ },
+ "atlan": {
+  "domain": "atlan.com",
+  "mx": {
+   "ok": true,
+   "provider": "Google Workspace",
+   "hosts": [
+    "aspmx.l.google.com",
+    "alt1.aspmx.l.google.com",
+    "alt2.aspmx.l.google.com"
+   ]
+  },
+  "pattern": "{first}.{last}",
+  "evidence": [
+   {
+    "kind": "mx",
+    "detail": "MX → Google Workspace (aspmx.l.google.com)"
+   },
+   {
+    "kind": "github",
+    "detail": "Commit by a team member uses {first}.{last}",
+    "url": "https://github.com/atlanhq/application-sdk"
+   },
+   {
+    "kind": "github",
+    "detail": "Commit by a team member uses {first}.{last}",
+    "url": "https://github.com/atlanhq/application-sdk"
+   }
+  ],
+  "confidence": "high",
+  "founders": {
+   "atlan--prukalpa-sankar": {
+    "email": "p•••••@atlan.com",
+    "confidence": "high",
+    "how": "{first}.{last} · seen at atlan.com",
+    "gravatar": false
+   },
+   "atlan--varun-banka": {
+    "email": "v•••••@atlan.com",
+    "confidence": "high",
+    "how": "{first}.{last} · seen at atlan.com",
+    "gravatar": false
+   }
+  }
+ },
+ "hyperverge": {
+  "domain": "hyperverge.co",
+  "mx": {
+   "ok": true,
+   "provider": "Google Workspace",
+   "hosts": [
+    "smtp.google.com",
+    "mx1.mailer91.com",
+    "mx2.mailer91.com"
+   ]
+  },
+  "pattern": "{first}",
+  "evidence": [
+   {
+    "kind": "mx",
+    "detail": "MX → Google Workspace (smtp.google.com)"
+   },
+   {
+    "kind": "github",
+    "detail": "Commit by a team member uses {first}",
+    "url": "https://github.com/hyperverge/HVCrashGuard"
+   }
+  ],
+  "confidence": "high",
+  "founders": {
+   "hyperverge--kedar-kulkarni": {
+    "email": "k••••@hyperverge.co",
+    "confidence": "high",
+    "how": "{first} · seen at hyperverge.co",
+    "gravatar": false
+   },
+   "hyperverge--vignesh-krishnakumar": {
+    "email": "v•••••@hyperverge.co",
+    "confidence": "high",
+    "how": "{first} · seen at hyperverge.co",
+    "gravatar": false
+   },
+   "hyperverge--praveen-kumar": {
+    "email": "p•••••@hyperverge.co",
+    "confidence": "high",
+    "how": "{first} · seen at hyperverge.co",
+    "gravatar": false
+   }
+  }
+ },
+ "unstop": {
+  "domain": "unstop.com",
+  "mx": {
+   "ok": true,
+   "provider": "Google Workspace",
+   "hosts": [
+    "aspmx.l.google.com",
+    "alt1.aspmx.l.google.com",
+    "alt2.aspmx.l.google.com"
+   ]
+  },
+  "pattern": "{first}",
+  "evidence": [
+   {
+    "kind": "mx",
+    "detail": "MX → Google Workspace (aspmx.l.google.com)"
+   },
+   {
+    "kind": "prior",
+    "detail": "No public evidence; using the common founder pattern {first}"
+   }
+  ],
+  "confidence": "medium",
+  "founders": {
+   "unstop--ankit-aggarwal": {
+    "email": "a••••@unstop.com",
+    "confidence": "medium",
+    "how": "{first} · common founder pattern",
+    "gravatar": false
+   }
+  }
+ },
+ "apna": {
+  "domain": "apna.co",
+  "mx": {
+   "ok": true,
+   "provider": "Google Workspace",
+   "hosts": [
+    "smtp.google.com",
+    "aspmx.l.google.com",
+    "alt2.aspmx.l.google.com"
+   ]
+  },
+  "pattern": "{first}",
+  "evidence": [
+   {
+    "kind": "mx",
+    "detail": "MX → Google Workspace (smtp.google.com)"
+   },
+   {
+    "kind": "prior",
+    "detail": "No public evidence; using the common founder pattern {first}"
+   }
+  ],
+  "confidence": "medium",
+  "founders": {
+   "apna--nirmit-parikh": {
+    "email": "n•••••@apna.co",
+    "confidence": "medium",
+    "how": "{first} · common founder pattern",
+    "gravatar": false
+   }
+  }
+ },
+ "pixxel": {
+  "domain": "pixxel.space",
+  "mx": {
+   "ok": true,
+   "provider": "Google Workspace",
+   "hosts": [
+    "smtp.google.com"
+   ]
+  },
+  "pattern": "{first}",
+  "evidence": [
+   {
+    "kind": "mx",
+    "detail": "MX → Google Workspace (smtp.google.com)"
+   },
+   {
+    "kind": "prior",
+    "detail": "No public evidence; using the common founder pattern {first}"
+   }
+  ],
+  "confidence": "medium",
+  "founders": {
+   "pixxel--awais-ahmed": {
+    "email": "a••••@pixxel.space",
+    "confidence": "medium",
+    "how": "{first} · common founder pattern",
+    "gravatar": false
+   },
+   "pixxel--kshitij-khandelwal": {
+    "email": "k•••••@pixxel.space",
+    "confidence": "medium",
+    "how": "{first} · common founder pattern",
+    "gravatar": false
+   }
+  }
+ },
+ "agnikul-cosmos": {
+  "domain": "agnikul.in",
+  "mx": {
+   "ok": true,
+   "provider": "Google Workspace",
+   "hosts": [
+    "aspmx.l.google.com",
+    "alt1.aspmx.l.google.com",
+    "alt2.aspmx.l.google.com"
+   ]
+  },
+  "pattern": "{first}_{last}",
+  "evidence": [
+   {
+    "kind": "mx",
+    "detail": "MX → Google Workspace (aspmx.l.google.com)"
+   },
+   {
+    "kind": "github",
+    "detail": "Commit by a team member uses {first}_{last}",
+    "url": "https://github.com/AgnikulCosmos/BSTF-PID-screen"
+   }
+  ],
+  "confidence": "high",
+  "founders": {
+   "agnikul-cosmos--srinath-ravichandran": {
+    "email": "s•••••@agnikul.in",
+    "confidence": "high",
+    "how": "{first}_{last} · seen at agnikul.in",
+    "gravatar": false
+   },
+   "agnikul-cosmos--moin-spm": {
+    "email": "m•••••@agnikul.in",
+    "confidence": "high",
+    "how": "{first}_{last} · seen at agnikul.in",
+    "gravatar": false
+   }
+  }
+ },
+ "postman": {
+  "domain": "postman.com",
+  "mx": {
+   "ok": true,
+   "provider": "Google Workspace",
+   "hosts": [
+    "aspmx.l.google.com",
+    "alt1.aspmx.l.google.com",
+    "alt2.aspmx.l.google.com"
+   ]
+  },
+  "pattern": "{first}.{last}",
+  "evidence": [
+   {
+    "kind": "mx",
+    "detail": "MX → Google Workspace (aspmx.l.google.com)"
+   },
+   {
+    "kind": "github",
+    "detail": "Commit by a team member uses {first}.{last}",
+    "url": "https://github.com/postmanlabs/passport-skills"
+   },
+   {
+    "kind": "github",
+    "detail": "Commit by a team member uses {first}.{last}",
+    "url": "https://github.com/postmanlabs/passport-skills"
+   },
+   {
+    "kind": "github",
+    "detail": "Commit by a team member uses {first}.{last}",
+    "url": "https://github.com/postmanlabs/postman-plugin"
+   },
+   {
+    "kind": "github",
+    "detail": "Commit by a team member uses {first}.{last}",
+    "url": "https://github.com/postmanlabs/postman-plugin"
+   },
+   {
+    "kind": "github",
+    "detail": "Commit by a team member uses {first}.{last}",
+    "url": "https://github.com/postmanlabs/postman-plugin"
+   },
+   {
+    "kind": "github",
+    "detail": "Commit by a team member uses {first}.{last}",
+    "url": "https://github.com/postmanlabs/postman-plugin"
+   },
+   {
+    "kind": "github",
+    "detail": "Commit by a team member uses {first}.{last}",
+    "url": "https://github.com/postmanlabs/postman-plugin"
+   },
+   {
+    "kind": "github",
+    "detail": "Commit by a team member uses {first}.{last}",
+    "url": "https://github.com/postmanlabs/postman-plugin"
+   },
+   {
+    "kind": "github",
+    "detail": "Commit by a team member uses {first}.{last}",
+    "url": "https://github.com/postmanlabs/postman-plugin"
+   },
+   {
+    "kind": "github",
+    "detail": "Commit by a team member uses {first}.{last}",
+    "url": "https://github.com/postmanlabs/postman-plugin"
+   },
+   {
+    "kind": "github",
+    "detail": "Commit by a team member uses {first}.{last}",
+    "url": "https://github.com/postmanlabs/postman-insights-agent"
+   }
+  ],
+  "confidence": "high",
+  "founders": {
+   "postman--abhinav-asthana": {
+    "email": "a•••••@postman.com",
+    "confidence": "high",
+    "how": "{first}.{last} · seen at postman.com",
+    "gravatar": false
+   },
+   "postman--ankit-sobti": {
+    "email": "a••••@postman.com",
+    "confidence": "high",
+    "how": "{first} · Gravatar exists for this address",
+    "gravatar": true
+   },
+   "postman--abhijit-kane": {
+    "email": "a•••••@postman.com",
+    "confidence": "high",
+    "how": "{first} · Gravatar exists for this address",
+    "gravatar": true
+   }
+  }
+ },
+ "browserstack": {
+  "domain": "browserstack.com",
+  "mx": {
+   "ok": true,
+   "provider": "Google Workspace",
+   "hosts": [
+    "smtp.google.com",
+    "aspmx.l.google.com",
+    "alt1.aspmx.l.google.com"
+   ]
+  },
+  "pattern": "{first}",
+  "evidence": [
+   {
+    "kind": "mx",
+    "detail": "MX → Google Workspace (smtp.google.com)"
+   },
+   {
+    "kind": "github",
+    "detail": "Commit by a team member uses {first}",
+    "url": "https://github.com/browserstack/mcp-server"
+   },
+   {
+    "kind": "github",
+    "detail": "Commit by a team member uses {first}",
+    "url": "https://github.com/browserstack/wdio-browserstack-service"
+   },
+   {
+    "kind": "github",
+    "detail": "Commit by a team member uses {first}",
+    "url": "https://github.com/browserstack/wdio-browserstack-service"
+   },
+   {
+    "kind": "github",
+    "detail": "Commit by a team member uses {first}",
+    "url": "https://github.com/browserstack/wdio-browserstack-service"
+   }
+  ],
+  "confidence": "high",
+  "founders": {
+   "browserstack--ritesh-arora": {
+    "email": "r•••••@browserstack.com",
+    "confidence": "high",
+    "how": "{first} · seen at browserstack.com",
+    "gravatar": false
+   },
+   "browserstack--nakul-aggarwal": {
+    "email": "n••••@browserstack.com",
+    "confidence": "high",
+    "how": "{first} · seen at browserstack.com",
+    "gravatar": false
+   }
+  }
+ },
+ "hasura": {
+  "domain": "hasura.io",
+  "mx": {
+   "ok": true,
+   "provider": "Google Workspace",
+   "hosts": [
+    "aspmx.l.google.com",
+    "alt1.aspmx.l.google.com",
+    "alt2.aspmx.l.google.com"
+   ]
+  },
+  "pattern": "{first}",
+  "evidence": [
+   {
+    "kind": "mx",
+    "detail": "MX → Google Workspace (aspmx.l.google.com)"
+   },
+   {
+    "kind": "github",
+    "detail": "Commit by a team member uses {first}",
+    "url": "https://github.com/hasura/ndc-hub"
+   },
+   {
+    "kind": "github",
+    "detail": "Commit by a team member uses {first}",
+    "url": "https://github.com/hasura/ndc-hub"
+   },
+   {
+    "kind": "github",
+    "detail": "Commit by a team member uses {first}",
+    "url": "https://github.com/hasura/ndc-hub"
+   },
+   {
+    "kind": "github",
+    "detail": "Commit by a team member uses {first}",
+    "url": "https://github.com/hasura/ndc-hub"
+   },
+   {
+    "kind": "github",
+    "detail": "Commit by a team member uses {first}",
+    "url": "https://github.com/hasura/ndc-hub"
+   },
+   {
+    "kind": "github",
+    "detail": "Commit by a team member uses {first}",
+    "url": "https://github.com/hasura/hasura-secret-refresh"
+   },
+   {
+    "kind": "github",
+    "detail": "Commit by a team member uses {first}",
+    "url": "https://github.com/hasura/hasura-secret-refresh"
+   },
+   {
+    "kind": "github",
+    "detail": "Commit by a team member uses {first}",
+    "url": "https://github.com/hasura/hasura-secret-refresh"
+   },
+   {
+    "kind": "github",
+    "detail": "Commit by a team member uses {first}{last}",
+    "url": "https://github.com/hasura/hasura-secret-refresh"
+   },
+   {
+    "kind": "github",
+    "detail": "Commit by a team member uses {first}",
+    "url": "https://github.com/hasura/ndc-postgres"
+   }
+  ],
+  "confidence": "high",
+  "founders": {
+   "hasura--tanmai-gopal": {
+    "email": "t•••••@hasura.io",
+    "confidence": "high",
+    "how": "{first} · seen at hasura.io",
+    "gravatar": false
+   },
+   "hasura--rajoshi-ghosh": {
+    "email": "r•••••@hasura.io",
+    "confidence": "high",
+    "how": "{first} · seen at hasura.io",
+    "gravatar": false
+   }
+  }
+ },
+ "appsmith": {
+  "domain": "appsmith.com",
+  "mx": {
+   "ok": true,
+   "provider": "Google Workspace",
+   "hosts": [
+    "aspmx.l.google.com",
+    "alt1.aspmx.l.google.com",
+    "alt2.aspmx.l.google.com"
+   ]
+  },
+  "pattern": "{first}",
+  "evidence": [
+   {
+    "kind": "mx",
+    "detail": "MX → Google Workspace (aspmx.l.google.com)"
+   },
+   {
+    "kind": "github",
+    "detail": "Commit by a team member uses {first}",
+    "url": "https://github.com/appsmithorg/appsmith"
+   },
+   {
+    "kind": "github",
+    "detail": "Commit by a team member uses {first}",
+    "url": "https://github.com/appsmithorg/appsmith"
+   },
+   {
+    "kind": "github",
+    "detail": "Commit by a team member uses {first}",
+    "url": "https://github.com/appsmithorg/appsmith"
+   }
+  ],
+  "confidence": "high",
+  "founders": {
+   "appsmith--abhishek-nayak": {
+    "email": "a•••••@appsmith.com",
+    "confidence": "high",
+    "how": "{first} · seen at appsmith.com",
+    "gravatar": false
+   },
+   "appsmith--arpit-mohan": {
+    "email": "a••••@appsmith.com",
+    "confidence": "high",
+    "how": "{first} · seen at appsmith.com",
+    "gravatar": false
+   },
+   "appsmith--nikhil-nandagopal": {
+    "email": "n•••••@appsmith.com",
+    "confidence": "high",
+    "how": "{first} · seen at appsmith.com",
+    "gravatar": false
+   }
+  }
+ },
+ "tooljet": {
+  "domain": "tooljet.com",
+  "mx": {
+   "ok": true,
+   "provider": "Google Workspace",
+   "hosts": [
+    "aspmx.l.google.com",
+    "alt1.aspmx.l.google.com",
+    "alt2.aspmx.l.google.com"
+   ]
+  },
+  "pattern": "{first}",
+  "evidence": [
+   {
+    "kind": "mx",
+    "detail": "MX → Google Workspace (aspmx.l.google.com)"
+   },
+   {
+    "kind": "github",
+    "detail": "Commit by a team member uses {first}",
+    "url": "https://github.com/ToolJet/ToolJet"
+   },
+   {
+    "kind": "github",
+    "detail": "Commit by a team member uses {first}",
+    "url": "https://github.com/ToolJet/ToolJet"
+   }
+  ],
+  "confidence": "high",
+  "founders": {
+   "tooljet--navaneeth-padanna-kalathil": {
+    "email": "n•••••@tooljet.com",
+    "confidence": "high",
+    "how": "{first} · Gravatar exists for this address",
+    "gravatar": true
+   }
+  }
+ },
+ "signoz": {
+  "domain": "signoz.io",
+  "mx": {
+   "ok": true,
+   "provider": "Google Workspace",
+   "hosts": [
+    "aspmx.l.google.com",
+    "alt1.aspmx.l.google.com",
+    "alt2.aspmx.l.google.com"
+   ]
+  },
+  "pattern": "{first}",
+  "evidence": [
+   {
+    "kind": "mx",
+    "detail": "MX → Google Workspace (aspmx.l.google.com)"
+   },
+   {
+    "kind": "website",
+    "detail": "Founder address published on the site ({first})",
+    "url": "https://signoz.io/about-us"
+   },
+   {
+    "kind": "website",
+    "detail": "Founder address published on the site ({first})",
+    "url": "https://signoz.io/privacy"
+   },
+   {
+    "kind": "github",
+    "detail": "Commit by a team member uses {first}",
+    "url": "https://github.com/SigNoz/signoz"
+   },
+   {
+    "kind": "github",
+    "detail": "Commit by a team member uses {first}",
+    "url": "https://github.com/SigNoz/signoz"
+   },
+   {
+    "kind": "github",
+    "detail": "Commit by a team member uses {first}",
+    "url": "https://github.com/SigNoz/signoz"
+   },
+   {
+    "kind": "github",
+    "detail": "Commit by a team member uses {first}.{last}",
+    "url": "https://github.com/SigNoz/signoz"
+   },
+   {
+    "kind": "github",
+    "detail": "Commit by a team member uses {first}",
+    "url": "https://github.com/SigNoz/primus.workflows"
+   },
+   {
+    "kind": "github",
+    "detail": "Commit by a team member uses {first}.{last}",
+    "url": "https://github.com/SigNoz/primus.workflows"
+   },
+   {
+    "kind": "github",
+    "detail": "Commit by a team member uses {first}.{last}",
+    "url": "https://github.com/SigNoz/primus.workflows"
+   },
+   {
+    "kind": "github",
+    "detail": "Commit by a team member uses {first}",
+    "url": "https://github.com/SigNoz/primus.workflows"
+   }
+  ],
+  "confidence": "high",
+  "founders": {
+   "signoz--pranay-prateek": {
+    "email": "p•••••@signoz.io",
+    "confidence": "public",
+    "how": "Exact address seen in a public source"
+   },
+   "signoz--ankit-nayan": {
+    "email": "a••••@signoz.io",
+    "confidence": "public",
+    "how": "Exact address seen in a public source"
+   }
+  }
+ },
+ "keploy": {
+  "domain": "keploy.io",
+  "mx": {
+   "ok": true,
+   "provider": "Google Workspace",
+   "hosts": [
+    "aspmx.l.google.com",
+    "alt1.aspmx.l.google.com",
+    "alt2.aspmx.l.google.com"
+   ]
+  },
+  "pattern": "{first}",
+  "evidence": [
+   {
+    "kind": "mx",
+    "detail": "MX → Google Workspace (aspmx.l.google.com)"
+   },
+   {
+    "kind": "prior",
+    "detail": "No public evidence; using the common founder pattern {first}"
+   }
+  ],
+  "confidence": "medium",
+  "founders": {
+   "keploy--neha-gupta": {
+    "email": "n•••@keploy.io",
+    "confidence": "medium",
+    "how": "{first} · common founder pattern",
+    "gravatar": false
+   },
+   "keploy--shubham-jain": {
+    "email": "s•••••@keploy.io",
+    "confidence": "medium",
+    "how": "{first} · common founder pattern",
+    "gravatar": false
+   }
+  }
+ },
+ "plane": {
+  "domain": "plane.so",
+  "mx": {
+   "ok": true,
+   "provider": "Google Workspace",
+   "hosts": [
+    "aspmx.l.google.com",
+    "alt1.aspmx.l.google.com",
+    "alt2.aspmx.l.google.com"
+   ]
+  },
+  "pattern": "{first}",
+  "evidence": [
+   {
+    "kind": "mx",
+    "detail": "MX → Google Workspace (aspmx.l.google.com)"
+   },
+   {
+    "kind": "github",
+    "detail": "Commit by a team member uses {first}",
+    "url": "https://github.com/makeplane/plane-mcp-server"
+   }
+  ],
+  "confidence": "high",
+  "founders": {
+   "plane--vamsi-kurama": {
+    "email": "v••••@plane.so",
+    "confidence": "high",
+    "how": "{first} · seen at plane.so",
+    "gravatar": false
+   },
+   "plane--vihar-kurama": {
+    "email": "v••••@plane.so",
+    "confidence": "high",
+    "how": "{first} · seen at plane.so",
+    "gravatar": false
+   }
+  }
+ },
+ "chatwoot": {
+  "domain": "chatwoot.com",
+  "mx": {
+   "ok": true,
+   "provider": "Google Workspace",
+   "hosts": [
+    "aspmx.l.google.com",
+    "alt1.aspmx.l.google.com",
+    "alt2.aspmx.l.google.com"
+   ]
+  },
+  "pattern": "{first}",
+  "evidence": [
+   {
+    "kind": "mx",
+    "detail": "MX → Google Workspace (aspmx.l.google.com)"
+   },
+   {
+    "kind": "github",
+    "detail": "Commit by a team member uses {first}",
+    "url": "https://github.com/chatwoot/chatwoot"
+   },
+   {
+    "kind": "github",
+    "detail": "Commit by a team member uses {first}",
+    "url": "https://github.com/chatwoot/chatwoot"
+   }
+  ],
+  "confidence": "high",
+  "founders": {
+   "chatwoot--pranav-raj-s": {
+    "email": "p•••••@chatwoot.com",
+    "confidence": "high",
+    "how": "{first} · Gravatar exists for this address",
+    "gravatar": true
+   },
+   "chatwoot--sojan-jose": {
+    "email": "s••••@chatwoot.com",
+    "confidence": "high",
+    "how": "{first} · Gravatar exists for this address",
+    "gravatar": true
+   },
+   "chatwoot--nithin-thomas": {
+    "email": "n•••••@chatwoot.com",
+    "confidence": "high",
+    "how": "{first} · seen at chatwoot.com",
+    "gravatar": false
+   }
+  }
+ },
+ "razorpay": {
+  "domain": "razorpay.com",
+  "mx": {
+   "ok": true,
+   "provider": "Google Workspace",
+   "hosts": [
+    "aspmx.l.google.com",
+    "alt1.aspmx.l.google.com",
+    "alt2.aspmx.l.google.com"
+   ]
+  },
+  "pattern": "{first}.{last}",
+  "evidence": [
+   {
+    "kind": "mx",
+    "detail": "MX → Google Workspace (aspmx.l.google.com)"
+   },
+   {
+    "kind": "github",
+    "detail": "Commit by a team member uses {first}.{last}",
+    "url": "https://github.com/razorpay/slashdocs"
+   },
+   {
+    "kind": "github",
+    "detail": "Commit by a team member uses {first}.{last}",
+    "url": "https://github.com/razorpay/i18nify"
+   },
+   {
+    "kind": "github",
+    "detail": "Commit by a team member uses {first}.{last}",
+    "url": "https://github.com/razorpay/i18nify"
+   },
+   {
+    "kind": "github",
+    "detail": "Commit by a team member uses {first}.{last}",
+    "url": "https://github.com/razorpay/i18nify"
+   },
+   {
+    "kind": "github",
+    "detail": "Commit by a team member uses {first}.{last}",
+    "url": "https://github.com/razorpay/i18nify"
+   },
+   {
+    "kind": "github",
+    "detail": "Commit by a team member uses {first}.{last}",
+    "url": "https://github.com/razorpay/i18nify"
+   },
+   {
+    "kind": "github",
+    "detail": "Commit by a team member uses {first}.{last}",
+    "url": "https://github.com/razorpay/i18nify"
+   },
+   {
+    "kind": "github",
+    "detail": "Commit by a team member uses {first}.{last}",
+    "url": "https://github.com/razorpay/blade"
+   },
+   {
+    "kind": "github",
+    "detail": "Commit by a team member uses {first}.{last}",
+    "url": "https://github.com/razorpay/blade"
+   }
+  ],
+  "confidence": "high",
+  "founders": {
+   "razorpay--harshil-mathur": {
+    "email": "h•••••@razorpay.com",
+    "confidence": "high",
+    "how": "{first} · Gravatar exists for this address",
+    "gravatar": true
+   },
+   "razorpay--shashank-kumar": {
+    "email": "s•••••@razorpay.com",
+    "confidence": "high",
+    "how": "{first} · Gravatar exists for this address",
+    "gravatar": true
+   }
+  }
+ },
+ "zerodha": {
+  "domain": "zerodha.com",
+  "mx": {
+   "ok": true,
+   "provider": "Google Workspace",
+   "hosts": [
+    "aspmx.l.google.com",
+    "alt1.aspmx.l.google.com",
+    "alt2.aspmx.l.google.com"
+   ]
+  },
+  "pattern": "{first}.{last}",
+  "evidence": [
+   {
+    "kind": "mx",
+    "detail": "MX → Google Workspace (aspmx.l.google.com)"
+   },
+   {
+    "kind": "github",
+    "detail": "Commit by a team member uses {first}.{last}",
+    "url": "https://github.com/zerodha/zerodhatech.github.io"
+   }
+  ],
+  "confidence": "high",
+  "founders": {
+   "zerodha--nithin-kamath": {
+    "email": "n•••••@zerodha.com",
+    "confidence": "high",
+    "how": "{first} · Gravatar exists for this address",
+    "gravatar": true
+   },
+   "zerodha--nikhil-kamath": {
+    "email": "n•••••@zerodha.com",
+    "confidence": "high",
+    "how": "{first}.{last} · seen at zerodha.com",
+    "gravatar": false
+   }
+  }
+ },
+ "juspay": {
+  "domain": "juspay.io",
+  "mx": {
+   "ok": true,
+   "provider": "Google Workspace",
+   "hosts": [
+    "smtp.google.com"
+   ]
+  },
+  "pattern": "{first}",
+  "evidence": [
+   {
+    "kind": "mx",
+    "detail": "MX → Google Workspace (smtp.google.com)"
+   },
+   {
+    "kind": "prior",
+    "detail": "No public evidence; using the common founder pattern {first}"
+   }
+  ],
+  "confidence": "medium",
+  "founders": {
+   "juspay--vimal-kumar": {
+    "email": "v••••@juspay.io",
+    "confidence": "medium",
+    "how": "{first} · common founder pattern",
+    "gravatar": false
+   },
+   "juspay--sheetal-lalwani": {
+    "email": "s•••••@juspay.io",
+    "confidence": "medium",
+    "how": "{first} · common founder pattern",
+    "gravatar": false
+   },
+   "juspay--ramanathan-rv": {
+    "email": "r•••••@juspay.io",
+    "confidence": "medium",
+    "how": "{first} · common founder pattern",
+    "gravatar": false
+   }
+  }
+ },
+ "setu": {
+  "domain": "setu.co",
+  "mx": {
+   "ok": true,
+   "provider": "Google Workspace",
+   "hosts": [
+    "aspmx.l.google.com",
+    "alt1.aspmx.l.google.com",
+    "alt2.aspmx.l.google.com"
+   ]
+  },
+  "pattern": "{first}",
+  "evidence": [
+   {
+    "kind": "mx",
+    "detail": "MX → Google Workspace (aspmx.l.google.com)"
+   },
+   {
+    "kind": "prior",
+    "detail": "No public evidence; using the common founder pattern {first}"
+   }
+  ],
+  "confidence": "medium",
+  "founders": {
+   "setu--sahil-kini": {
+    "email": "s••••@setu.co",
+    "confidence": "medium",
+    "how": "{first} · common founder pattern",
+    "gravatar": false
+   },
+   "setu--nikhil-kumar": {
+    "email": "n•••••@setu.co",
+    "confidence": "medium",
+    "how": "{first} · common founder pattern",
+    "gravatar": false
+   }
+  }
+ },
+ "skyroot-aerospace": {
+  "domain": "skyroot.in",
+  "mx": {
+   "ok": true,
+   "provider": "Microsoft 365",
+   "hosts": [
+    "skyroot-in-1.fortimailcloud.com",
+    "skyroot-in-2.fortimailcloud.com",
+    "skyroot-in.mail.protection.outlook.com"
+   ]
+  },
+  "pattern": "{first}",
+  "evidence": [
+   {
+    "kind": "mx",
+    "detail": "MX → Microsoft 365 (skyroot-in-1.fortimailcloud.com)"
+   },
+   {
+    "kind": "prior",
+    "detail": "No public evidence; using the common founder pattern {first}"
+   }
+  ],
+  "confidence": "medium",
+  "founders": {
+   "skyroot-aerospace--pawan-kumar-chandana": {
+    "email": "p••••@skyroot.in",
+    "confidence": "medium",
+    "how": "{first} · common founder pattern",
+    "gravatar": false
+   },
+   "skyroot-aerospace--naga-bharath-daka": {
+    "email": "n•••@skyroot.in",
+    "confidence": "medium",
+    "how": "{first} · common founder pattern",
+    "gravatar": false
+   }
+  }
+ },
+ "qure-ai": {
+  "domain": "qure.ai",
+  "mx": {
+   "ok": true,
+   "provider": "Microsoft 365",
+   "hosts": [
+    "qure-ai.mail.protection.outlook.com"
+   ]
+  },
+  "pattern": "{first}",
+  "evidence": [
+   {
+    "kind": "mx",
+    "detail": "MX → Microsoft 365 (qure-ai.mail.protection.outlook.com)"
+   },
+   {
+    "kind": "prior",
+    "detail": "No public evidence; using the common founder pattern {first}"
+   }
+  ],
+  "confidence": "medium",
+  "founders": {
+   "qure-ai--prashant-warier": {
+    "email": "p•••••@qure.ai",
+    "confidence": "medium",
+    "how": "{first} · common founder pattern",
+    "gravatar": false
+   },
+   "qure-ai--pooja-rao": {
+    "email": "p••••@qure.ai",
+    "confidence": "medium",
+    "how": "{first} · common founder pattern",
+    "gravatar": false
+   }
+  }
+ },
+ "niramai": {
+  "domain": "niramai.com",
+  "mx": {
+   "ok": true,
+   "provider": "Google Workspace",
+   "hosts": [
+    "aspmx.l.google.com",
+    "alt2.aspmx.l.google.com",
+    "alt1.aspmx.l.google.com"
+   ]
+  },
+  "pattern": "{first}",
+  "evidence": [
+   {
+    "kind": "mx",
+    "detail": "MX → Google Workspace (aspmx.l.google.com)"
+   },
+   {
+    "kind": "prior",
+    "detail": "No public evidence; using the common founder pattern {first}"
+   }
+  ],
+  "confidence": "medium",
+  "founders": {
+   "niramai--geetha-manjunath": {
+    "email": "g•••••@niramai.com",
+    "confidence": "medium",
+    "how": "{first} · common founder pattern",
+    "gravatar": false
+   },
+   "niramai--nidhi-mathur": {
+    "email": "n••••@niramai.com",
+    "confidence": "medium",
+    "how": "{first} · common founder pattern",
+    "gravatar": false
+   }
+  }
+ },
+ "tricog-health": {
+  "domain": "tricog.com",
+  "mx": {
+   "ok": true,
+   "provider": "Google Workspace",
+   "hosts": [
+    "aspmx.l.google.com",
+    "alt1.aspmx.l.google.com",
+    "alt2.aspmx.l.google.com"
+   ]
+  },
+  "pattern": "{first}",
+  "evidence": [
+   {
+    "kind": "mx",
+    "detail": "MX → Google Workspace (aspmx.l.google.com)"
+   },
+   {
+    "kind": "prior",
+    "detail": "No public evidence; using the common founder pattern {first}"
+   }
+  ],
+  "confidence": "medium",
+  "founders": {
+   "tricog-health--charit-bhograj": {
+    "email": "c•••••@tricog.com",
+    "confidence": "medium",
+    "how": "{first} · common founder pattern",
+    "gravatar": false
+   },
+   "tricog-health--zainul-charbiwala": {
+    "email": "z•••••@tricog.com",
+    "confidence": "medium",
+    "how": "{first} · common founder pattern",
+    "gravatar": false
+   },
+   "tricog-health--udayan-dasgupta": {
+    "email": "u•••••@tricog.com",
+    "confidence": "medium",
+    "how": "{first} · common founder pattern",
+    "gravatar": false
+   }
+  }
+ },
+ "sigtuple": {
+  "domain": "sigtuple.com",
+  "mx": {
+   "ok": true,
+   "provider": "Google Workspace",
+   "hosts": [
+    "aspmx.l.google.com",
+    "alt1.aspmx.l.google.com",
+    "alt2.aspmx.l.google.com"
+   ]
+  },
+  "pattern": "{first}",
+  "evidence": [
+   {
+    "kind": "mx",
+    "detail": "MX → Google Workspace (aspmx.l.google.com)"
+   },
+   {
+    "kind": "prior",
+    "detail": "No public evidence; using the common founder pattern {first}"
+   }
+  ],
+  "confidence": "medium",
+  "founders": {
+   "sigtuple--tathagato-rai-dastidar": {
+    "email": "t•••••@sigtuple.com",
+    "confidence": "medium",
+    "how": "{first} · common founder pattern",
+    "gravatar": false
+   },
+   "sigtuple--rohit-kumar-pandey": {
+    "email": "r••••@sigtuple.com",
+    "confidence": "high",
+    "how": "{first} · Gravatar exists for this address",
+    "gravatar": true
+   },
+   "sigtuple--apurv-anand": {
+    "email": "a••••@sigtuple.com",
+    "confidence": "high",
+    "how": "{first} · Gravatar exists for this address",
+    "gravatar": true
+   }
+  }
+ },
+ "5c-network": {
+  "domain": "5cnetwork.com",
+  "mx": {
+   "ok": true,
+   "provider": "Security gateway",
+   "hosts": [
+    "d303137.a.ess.in.barracudanetworks.com",
+    "d303137.b.ess.in.barracudanetworks.com"
+   ]
+  },
+  "pattern": "{first}",
+  "evidence": [
+   {
+    "kind": "mx",
+    "detail": "MX → Security gateway (d303137.a.ess.in.barracudanetworks.com)"
+   },
+   {
+    "kind": "prior",
+    "detail": "No public evidence; using the common founder pattern {first}"
+   }
+  ],
+  "confidence": "medium",
+  "founders": {
+   "5c-network--kalyan-sivasailam": {
+    "email": "k•••••@5cnetwork.com",
+    "confidence": "medium",
+    "how": "{first} · common founder pattern",
+    "gravatar": false
+   },
+   "5c-network--syed-sabbir-ahmed": {
+    "email": "s•••@5cnetwork.com",
+    "confidence": "medium",
+    "how": "{first} · common founder pattern",
+    "gravatar": false
+   }
+  }
+ },
+ "dozee": {
+  "domain": "dozee.health",
+  "mx": {
+   "ok": false,
+   "provider": "None",
+   "hosts": []
+  },
+  "pattern": "{first}",
+  "evidence": [
+   {
+    "kind": "mx",
+    "detail": "No MX record: domain does not receive mail"
+   },
+   {
+    "kind": "prior",
+    "detail": "No public evidence; using the common founder pattern {first}"
+   }
+  ],
+  "confidence": "low",
+  "founders": {
+   "dozee--mudit-dandwate": {
+    "email": "m••••@dozee.health",
+    "confidence": "low",
+    "how": "{first} · common founder pattern",
+    "gravatar": false
+   },
+   "dozee--gaurav-parchani": {
+    "email": "g•••••@dozee.health",
+    "confidence": "low",
+    "how": "{first} · common founder pattern",
+    "gravatar": false
+   }
+  }
+ },
+ "ultrahuman": {
+  "domain": "ultrahuman.com",
+  "mx": {
+   "ok": true,
+   "provider": "Google Workspace",
+   "hosts": [
+    "aspmx.l.google.com",
+    "alt1.aspmx.l.google.com",
+    "alt2.aspmx.l.google.com"
+   ]
+  },
+  "pattern": "{first}",
+  "evidence": [
+   {
+    "kind": "mx",
+    "detail": "MX → Google Workspace (aspmx.l.google.com)"
+   },
+   {
+    "kind": "prior",
+    "detail": "No public evidence; using the common founder pattern {first}"
+   }
+  ],
+  "confidence": "medium",
+  "founders": {
+   "ultrahuman--mohit-kumar": {
+    "email": "m••••@ultrahuman.com",
+    "confidence": "medium",
+    "how": "{first} · common founder pattern",
+    "gravatar": false
+   },
+   "ultrahuman--vatsal-singhal": {
+    "email": "v•••••@ultrahuman.com",
+    "confidence": "medium",
+    "how": "{first} · common founder pattern",
+    "gravatar": false
+   }
+  }
+ },
+ "eka-care": {
+  "domain": "eka.care",
+  "mx": {
+   "ok": true,
+   "provider": "Google Workspace",
+   "hosts": [
+    "aspmx.l.google.com",
+    "alt1.aspmx.l.google.com",
+    "alt2.aspmx.l.google.com"
+   ]
+  },
+  "pattern": "{first}.{last}",
+  "evidence": [
+   {
+    "kind": "mx",
+    "detail": "MX → Google Workspace (aspmx.l.google.com)"
+   },
+   {
+    "kind": "github",
+    "detail": "Commit by a team member uses {first}.{last}",
+    "url": "https://github.com/eka-care/ekascribe-ios"
+   },
+   {
+    "kind": "github",
+    "detail": "Commit by a team member uses {first}.{last}",
+    "url": "https://github.com/eka-care/ekascribe-ios"
+   },
+   {
+    "kind": "github",
+    "detail": "Commit by a team member uses {first}.{last}",
+    "url": "https://github.com/eka-care/eka-docs"
+   },
+   {
+    "kind": "github",
+    "detail": "Commit by a team member uses {first}.{last}",
+    "url": "https://github.com/eka-care/eka-docs"
+   },
+   {
+    "kind": "github",
+    "detail": "Commit by a team member uses {first}.{last}",
+    "url": "https://github.com/eka-care/echo-sdk"
+   },
+   {
+    "kind": "github",
+    "detail": "Commit by a team member uses {first}.{last}",
+    "url": "https://github.com/eka-care/echo-sdk"
+   }
+  ],
+  "confidence": "high",
+  "founders": {
+   "eka-care--vikalp-sahni": {
+    "email": "v•••••@eka.care",
+    "confidence": "high",
+    "how": "{first}.{last} · seen at eka.care",
+    "gravatar": false
+   },
+   "eka-care--deepak-tuli": {
+    "email": "d•••••@eka.care",
+    "confidence": "high",
+    "how": "{first}.{last} · seen at eka.care",
+    "gravatar": false
+   }
+  }
+ },
+ "bugworks-research": {
+  "domain": "bugworks.com",
+  "mx": {
+   "ok": true,
+   "provider": "Other",
+   "hosts": [
+    "mail.bugworks.com",
+    "mail-backup.bugworks.com"
+   ]
+  },
+  "pattern": "{first}",
+  "evidence": [
+   {
+    "kind": "mx",
+    "detail": "MX → Other (mail.bugworks.com)"
+   },
+   {
+    "kind": "prior",
+    "detail": "No public evidence; using the common founder pattern {first}"
+   }
+  ],
+  "confidence": "medium",
+  "founders": {
+   "bugworks-research--anand-anandkumar": {
+    "email": "a••••@bugworks.com",
+    "confidence": "medium",
+    "how": "{first} · common founder pattern",
+    "gravatar": false
+   },
+   "bugworks-research--santanu-datta": {
+    "email": "s•••••@bugworks.com",
+    "confidence": "medium",
+    "how": "{first} · common founder pattern",
+    "gravatar": false
+   },
+   "bugworks-research--v-balasubramanian": {
+    "email": "b•••••@bugworks.com",
+    "confidence": "medium",
+    "how": "{first} · common founder pattern",
+    "gravatar": false
+   }
+  }
+ },
+ "string-bio": {
+  "domain": "stringbio.com",
+  "mx": {
+   "ok": true,
+   "provider": "Microsoft 365",
+   "hosts": [
+    "stringbio-com.mail.protection.outlook.com"
+   ]
+  },
+  "pattern": "{first}",
+  "evidence": [
+   {
+    "kind": "mx",
+    "detail": "MX → Microsoft 365 (stringbio-com.mail.protection.outlook.com)"
+   },
+   {
+    "kind": "prior",
+    "detail": "No public evidence; using the common founder pattern {first}"
+   }
+  ],
+  "confidence": "medium",
+  "founders": {
+   "string-bio--ezhil-subbian": {
+    "email": "e••••@stringbio.com",
+    "confidence": "medium",
+    "how": "{first} · common founder pattern",
+    "gravatar": false
+   },
+   "string-bio--vinod-ml-kumar": {
+    "email": "v••••@stringbio.com",
+    "confidence": "medium",
+    "how": "{first} · common founder pattern",
+    "gravatar": false
+   }
+  }
+ },
+ "neodocs": {
+  "domain": "neodocs.in",
+  "mx": {
+   "ok": true,
+   "provider": "Zoho Mail",
+   "hosts": [
+    "mx.zoho.in",
+    "mx2.zoho.in",
+    "mx3.zoho.in"
+   ]
+  },
+  "pattern": "{first}",
+  "evidence": [
+   {
+    "kind": "mx",
+    "detail": "MX → Zoho Mail (mx.zoho.in)"
+   },
+   {
+    "kind": "prior",
+    "detail": "No public evidence; using the common founder pattern {first}"
+   }
+  ],
+  "confidence": "medium",
+  "founders": {
+   "neodocs--nikunj-malpani": {
+    "email": "n•••••@neodocs.in",
+    "confidence": "medium",
+    "how": "{first} · common founder pattern",
+    "gravatar": false
+   },
+   "neodocs--pratik-lodha": {
+    "email": "p•••••@neodocs.in",
+    "confidence": "medium",
+    "how": "{first} · common founder pattern",
+    "gravatar": false
+   },
+   "neodocs--anurag-meena": {
+    "email": "a•••••@neodocs.in",
+    "confidence": "medium",
+    "how": "{first} · common founder pattern",
+    "gravatar": false
+   }
+  }
+ },
+ "wysa": {
+  "domain": "wysa.com",
+  "mx": {
+   "ok": true,
+   "provider": "Google Workspace",
+   "hosts": [
+    "aspmx.l.google.com",
+    "alt1.aspmx.l.google.com",
+    "alt2.aspmx.l.google.com"
+   ]
+  },
+  "pattern": "{first}",
+  "evidence": [
+   {
+    "kind": "mx",
+    "detail": "MX → Google Workspace (aspmx.l.google.com)"
+   },
+   {
+    "kind": "prior",
+    "detail": "No public evidence; using the common founder pattern {first}"
+   }
+  ],
+  "confidence": "medium",
+  "founders": {
+   "wysa--jo-aggarwal": {
+    "email": "j••@wysa.com",
+    "confidence": "medium",
+    "how": "{first} · common founder pattern",
+    "gravatar": false
+   },
+   "wysa--ramakant-vempati": {
+    "email": "r•••••@wysa.com",
+    "confidence": "medium",
+    "how": "{first} · common founder pattern",
+    "gravatar": false
+   }
+  }
+ }
+}
