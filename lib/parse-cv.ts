@@ -124,6 +124,7 @@ export function parseCV(text: string, links: string[] = []): Profile {
   const degree = degreeLine
     .replace(/Bachelor of Technology\s*\(B\.?Tech\)/i, "B.Tech")
     .replace(/Bachelor of Technology/i, "B.Tech")
+    .replace(/\b(B\.Tech)[\s,]+B\.?Tech\b/i, "$1")
     .replace(/\s*(19|20)\d\d\s*[–—-]\s*((19|20)\d\d|present)/i, "")
     .trim();
   const years = eduLines.join(" ").match(/(19|20)\d\d\s*[–—-]\s*((19|20)\d\d|present)/i)?.[0];

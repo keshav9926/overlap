@@ -2,7 +2,7 @@
 
 **Keshav Kakani** · B.Tech Bioengineering + AI, IIT Jodhpur ('28) · Proofr founding full-stack assignment · 7 December 2026
 
-Tool: _[hosted link]_ · Code: https://github.com/keshav9926/overlap
+Tool: https://keshav9926.github.io/overlap/ · Code: https://github.com/keshav9926/overlap
 
 ---
 
@@ -111,12 +111,12 @@ Three tones (Crisp / Warm / Bold) and "lead with another overlap" give variety w
 
 - **Claude Code (Claude Opus 5.5)** was my pair programmer throughout. I designed the product (the "common ground" idea, the Venn, the truth-first composer, the scoring signals, the email-evidence strategy) and directed the build; Claude wrote much of the code with me, and I reviewed and tested it.
 - **AI-assisted research:** three parallel research agents compiled the startup and founder data under a strict schema ("source URL for every fact; leave it null if unsure"). A fourth checked current pricing for finders and verifiers, port-25 policies and the Indian grievance-officer rules, with citations. I spot-checked their output, kept their uncertainty notes, and reran the email pipeline twice after finding a false-positive bug.
-- **Free and open-source tools:** pdf.js (CV parsing in the browser), the GitHub REST API (public commits), Cloudflare DNS-over-HTTPS (MX), Gravatar (existence signal), Gmail compose links (sending), Vercel Hobby (hosting).
+- **Free and open-source tools:** pdf.js (CV parsing in the browser), the GitHub REST API (public commits), Cloudflare DNS-over-HTTPS (MX), Gravatar (existence signal), Gmail compose links (sending), GitHub Pages + Actions (hosting and CI: every push runs the self-check, then deploys).
 - **No LLM at runtime.** A deliberate choice, explained under Limitations.
 
 ## Tech stack and architecture
 
-**Stack:** Next.js 16 (App Router) + TypeScript + Tailwind v4, deployed on Vercel. The only extra dependency is `pdfjs-dist`.
+**Stack:** Next.js 16 (App Router) + TypeScript + Tailwind v4, hosted free on GitHub Pages as a static export (the same code deploys to Vercel with the server route). The only extra dependency is `pdfjs-dist`.
 
 ```
 Browser                                            Server (one route)
@@ -136,11 +136,11 @@ data/startups.json · data/emails.json (masked)     scripts/check.ts (self-check
 
 ## Costs
 
-- **To run today: ₹0.** Vercel Hobby, free public APIs, no LLM, no database. The CV is parsed on the user's device.
+- **To run today: ₹0.** GitHub Pages (static), free public APIs, no LLM, no database. The CV is parsed on the user's device.
 - **To refresh the database:** about 70 seconds and $0 for 39 domains on a laptop.
 - **At scale (10,000 users, 5,000 founders):**
   - Enrichment: ≈ $5–15 per refresh with the DIY + verifier approach (see Email-finding method).
-  - Hosting: a few dollars on Vercel Pro, because the app is static plus one light route.
+  - Hosting: still ₹0 on GitHub Pages for the static app, or a few dollars on Vercel Pro once the server route is needed.
   - Real sending needs Gmail OAuth (free; Google's verification process applies to sensitive scopes).
   - An optional LLM for tone polish: a small open model (Llama/Qwen class) costs fractions of a rupee per draft on a hosted inference API, or ₹0 locally via Ollama.
 

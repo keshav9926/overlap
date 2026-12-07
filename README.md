@@ -4,7 +4,7 @@ A cold-emailing tool for students reaching out to **Indian startup founders**. U
 
 Built for the Proofr founding full-stack assignment. **Test mode is locked: no founder is ever emailed.**
 
-**Live:** _see submission link_ · **Methodology:** _see Google Doc link_
+**Live:** https://keshav9926.github.io/overlap/ (static build; run locally for the full server-side Email Lab)
 
 ## The flow
 

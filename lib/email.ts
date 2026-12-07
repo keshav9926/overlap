@@ -71,9 +71,11 @@ export function emailsAt(text: string, domain: string): string[] {
   return [...new Set((text.match(re) ?? []).map((e) => e.toLowerCase().replace(/^(%20|u003[ec]|x3[ec])+/, "")))];
 }
 
+/** Mask each part of the local part but keep its shape: harshil.mathur@x -> h•••••.m•••••@x. */
 export function mask(email: string): string {
   const [local, domain] = email.split("@");
-  return `${local[0]}${"•".repeat(Math.max(2, Math.min(local.length - 1, 5)))}@${domain}`;
+  if (local.includes("•")) return email;
+  return `${local.replace(/[a-z0-9]+/gi, (w) => w[0] + "•".repeat(Math.max(2, Math.min(w.length - 1, 5))))}@${domain}`;
 }
 
 export function mxProvider(hosts: string[]): string {
