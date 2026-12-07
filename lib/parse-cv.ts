@@ -91,6 +91,7 @@ const BULLET_RE = /^\s*[•●▪◦‣∙·*\-–]\s*/;
 const SPLIT_RE = /\s+[—–|-]\s+/;
 
 export function parseCV(text: string, links: string[] = []): Profile {
+  text = text.replace(/([a-z])-\r?\n([a-z])/g, "$1$2"); // re-join words hyphenated across lines
   const lines = text
     .split(/\r?\n/)
     .map((l) => l.replace(/\s+/g, " ").replace(/ ([,;.:)])/g, "$1").trim())

@@ -25,7 +25,7 @@ assert.equal(normalizeSchool("IIT Madras"), "IIT Madras");
 const mk = (id: string, school: string, tags: string[]): Startup => ({
   id, name: id, domain: `${id}.com`, website: "", city: "Bengaluru", founded: 2020, stage: "Seed", sectors: ["AI/ML"], tags,
   oneLiner: "", whyMe: "", careersUrl: null, githubOrg: null, sources: ["https://example.com"], notes: null,
-  founders: [{ id: `${id}-f`, name: `Asha ${id}`, role: "Co-founder & CTO", education: [{ school }], pastCompanies: [], highlights: [], sources: ["https://example.com"] }],
+  founders: [{ id: `${id}-f`, name: `Asha ${id}`, role: "Co-founder & CTO", education: [{ school }], pastCompanies: ["Google"], highlights: [], sources: ["https://example.com"] }],
 });
 const ranked = rank(p, [mk("plain", "Stanford University", ["payments"]), mk("alum", "Indian Institute of Technology, Jodhpur", ["agents", "mcp"])]);
 assert.equal(ranked[0].person.startup.id, "alum");

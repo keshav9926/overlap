@@ -31,7 +31,8 @@ export function facts(profile: Profile, person: Person): { you: Fact[]; them: Fa
     { label: "Founder · Past companies", text: person.pastCompanies.join(" · "), url: src, org: true },
     { label: "Founder · Highlights", text: person.highlights.join(" · "), url: src },
     { label: "Founder · Hometown", text: person.hometown ?? "", url: src, org: true },
-    { label: "Startup · Profile", text: `${s.name} ${s.oneLiner} ${s.city} ${s.stage} ${s.founded ?? ""}`, url: s.sources[0], org: true },
+    { label: "Startup · Name & city", text: `${s.name} · ${s.city}`, url: s.sources[0], org: true },
+    { label: "Startup · Profile", text: `${s.oneLiner} ${s.stage} ${s.founded ?? ""}`, url: s.sources[0] },
     { label: "Startup · Focus", text: [...s.tags, ...s.sectors].join(" · "), url: s.sources[0] },
   ];
   return { you, them };
@@ -65,8 +66,11 @@ export function checkClaims(text: string, f: { you: Fact[]; them: Fact[] }): Cla
     // "at/from/with X" is an affiliation claim: X must be a school, employer, project or place, not just a word in a bullet.
     const org = /\b(at|from|with|joined|for)\s+(an?\s+|the\s+)?$/i.test(text.slice(Math.max(0, start + offset - 14), start + offset));
     const pool = (xs: Fact[]) => (org ? xs.filter((x) => x.org) : xs);
+    // "I ... at X" is a claim about the sender, so only the sender's facts can back it.
+    const sentence = text.slice(Math.max(text.lastIndexOf(".", start), text.lastIndexOf("\n", start), 0), start);
+    const aboutMe = org && /\b(I|I'm|I've|my)\b/.test(sentence) && !/\byou(r)?\b/i.test(sentence);
     const y = find(raw, pool(f.you));
-    const th = find(raw, pool(f.them));
+    const th = aboutMe ? undefined : find(raw, pool(f.them));
     const hit = y ? { src: "you" as const, where: y.label, url: y.url } : th ? { src: "them" as const, where: th.label, url: th.url } : null;
     if (hit) claims.push({ text: raw, start: start + offset, end: start + offset + raw.length, ...hit });
     else if (/^\d/.test(raw) || /[A-Z]/.test(raw)) {
